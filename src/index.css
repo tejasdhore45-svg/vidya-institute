@@ -43,6 +43,11 @@
   @apply sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-white;
 }
 
+/* Hide WhatsApp float while chatbot is open so it doesn't cover the send button on mobile */
+body.chatbot-open .whatsapp-float {
+  display: none;
+}
+
 /* Respect reduced motion preferences (WCAG 2.2) */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

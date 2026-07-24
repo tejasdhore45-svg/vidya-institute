@@ -22,6 +22,11 @@ export default function Chatbot() {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [messages, typing]);
 
+  useEffect(() => {
+    document.body.classList.toggle('chatbot-open', isOpen);
+    return () => document.body.classList.remove('chatbot-open');
+  }, [isOpen]);
+
   const toggleLang = () => {
     const next = language === 'en' ? 'hi' : 'en';
     setLanguage(next);
