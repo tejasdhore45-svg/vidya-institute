@@ -1,0 +1,21 @@
+{
+  "session": "2026-27",
+  "semesters": [
+    {
+      "name": "Semester I",
+      "period": "July – November 2026",
+      "events": ["Orientation Week (1-7 Jul)", "Classes Begin (8 Jul)", "Mid-Term Exams (Sep)", "End-Semester Exams (Nov)"]
+    },
+    {
+      "name": "Semester II",
+      "period": "December 2026 – April 2027",
+      "events": ["Classes Resume (2 Dec)", "Annual Sports Day (Jan)", "Pre-Final Exams (Mar)", "Final Exams (Apr)"]
+    }
+  ],
+  "holidays": [
+    { "name": "Independence Day", "date": "15 August 2026" },
+    { "name": "Diwali Break", "date": "20 Oct – 3 Nov 2026" },
+    { "name": "Winter Break", "date": "25 Dec 2026 – 1 Jan 2027" },
+    { "name": "Holi", "date": "14 March 2027" }
+  ]
+}

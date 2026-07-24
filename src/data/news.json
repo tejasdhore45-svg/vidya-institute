@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "date": "12 July 2026",
+    "title": "Admissions Open for Session 2026-27",
+    "excerpt": "Online applications are now being accepted for all UG, PG, Diploma, and School programs. Early applicants receive a 10% fee concession.",
+    "category": "Admission"
+  },
+  {
+    "id": 2,
+    "date": "8 July 2026",
+    "title": "NAAC A+ Accreditation Renewed",
+    "excerpt": "Vidya Bharati Institute has successfully renewed its NAAC A+ grade, reaffirming our commitment to academic excellence.",
+    "category": "Achievement"
+  },
+  {
+    "id": 3,
+    "date": "1 July 2026",
+    "title": "New AI & Robotics Lab Inaugurated",
+    "excerpt": "A state-of-the-art AI and Robotics laboratory worth ₹2.5 Crore has been inaugurated for engineering students.",
+    "category": "Campus"
+  },
+  {
+    "id": 4,
+    "date": "25 June 2026",
+    "title": "Scholarship Applications Now Open",
+    "excerpt": "Merit-cum-means scholarships available for deserving students. Apply before 15 July 2026.",
+    "category": "Scholarship"
+  }
+]

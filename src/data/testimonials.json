@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Priya Deshmukh", "course": "B.Tech CSE, 2024", "text": "VBHI gave me the perfect blend of academics and practical exposure. The faculty mentored me through internships at top tech companies.", "rating": 5, "image": "https://i.pravatar.cc/200?img=32" },
+  { "id": 2, "name": "Arjun Mehta", "course": "MBA, 2023", "text": "The MBA program's industry connect and live projects prepared me for real corporate challenges. I landed my dream job within 2 months of graduation.", "rating": 5, "image": "https://i.pravatar.cc/200?img=15" },
+  { "id": 3, "name": "Mrs. Sunita Rao", "course": "Parent of 12th Science Student", "text": "As a parent, I appreciate the transparent fee structure and regular communication. The online admission process saved us multiple trips to the campus.", "rating": 5, "image": "https://i.pravatar.cc/200?img=44" }
+]

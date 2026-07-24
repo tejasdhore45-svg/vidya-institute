@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Dr. Rajesh Verma", "designation": "Principal & Professor", "department": "Administration", "qualification": "Ph.D. in Education Management, M.Ed.", "experience": "28 years", "image": "https://i.pravatar.cc/400?img=12" },
+  { "id": 2, "name": "Prof. Priya Nair", "designation": "Head of Department", "department": "Computer Science & Engineering", "qualification": "Ph.D. in Computer Science, M.Tech IIT Bombay", "experience": "18 years", "image": "https://i.pravatar.cc/400?img=9" },
+  { "id": 3, "name": "Dr. Amit Deshmukh", "designation": "Professor", "department": "Mechanical Engineering", "qualification": "Ph.D. Mechanical Engineering, B.E. COEP Pune", "experience": "22 years", "image": "https://i.pravatar.cc/400?img=13" },
+  { "id": 4, "name": "Dr. Sunita Patil", "designation": "Dean", "department": "Medical Sciences", "qualification": "MD (General Medicine), MBBS BJ Medical College", "experience": "20 years", "image": "https://i.pravatar.cc/400?img=16" },
+  { "id": 5, "name": "Prof. Vikram Singh", "designation": "Associate Professor", "department": "MBA & Management Studies", "qualification": "Ph.D. in Business Administration, MBA IIM Ahmedabad", "experience": "15 years", "image": "https://i.pravatar.cc/400?img=14" },
+  { "id": 6, "name": "Mrs. Kavita Joshi", "designation": "Senior Faculty", "department": "Junior College (Science)", "qualification": "M.Sc. Physics, B.Ed., NET Qualified", "experience": "12 years", "image": "https://i.pravatar.cc/400?img=25" }
+]

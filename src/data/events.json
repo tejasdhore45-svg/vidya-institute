@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "date": "20 July 2026",
+    "time": "10:00 AM",
+    "title": "Engineering Entrance Test (VBHI-ET)",
+    "location": "Main Campus, Block A",
+    "description": "Entrance examination for B.Tech programs. Admit cards available on website."
+  },
+  {
+    "id": 2,
+    "date": "25 July 2026",
+    "time": "9:00 AM",
+    "title": "Parent-Teacher Meeting (School Wing)",
+    "location": "Auditorium Hall",
+    "description": "Quarterly PTM for Class 11th and 12th students and parents."
+  },
+  {
+    "id": 3,
+    "date": "1 August 2026",
+    "time": "11:00 AM",
+    "title": "Annual Cultural Fest – Utsav 2026",
+    "location": "Open Air Amphitheatre",
+    "description": "Three-day cultural extravaganza with music, dance, drama, and food stalls."
+  },
+  {
+    "id": 4,
+    "date": "10 August 2026",
+    "time": "2:00 PM",
+    "title": "Campus Placement Drive – TCS & Infosys",
+    "location": "Placement Cell, Block C",
+    "description": "On-campus recruitment for final year B.Tech and MBA students."
+  }
+]

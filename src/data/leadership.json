@@ -1,0 +1,25 @@
+{
+  "principal": {
+    "name": "Dr. Rajesh Verma",
+    "designation": "Principal & Director",
+    "qualification": "Ph.D. in Education Management, M.Ed., M.A. English",
+    "experience": "28 years in academic leadership",
+    "image": "https://i.pravatar.cc/500?img=12",
+    "message": "At Vidya Bharati Institute, we believe every student has unlimited potential. Our mission is to nurture that potential through world-class education, innovative teaching methods, and a supportive campus environment. I invite you to join our family of 12,500+ learners and embark on a transformative educational journey."
+  },
+  "director": {
+    "name": "Prof. Sunita Rao",
+    "designation": "Academic Director",
+    "qualification": "Ph.D. in Educational Psychology, NET Qualified",
+    "experience": "22 years in curriculum development",
+    "image": "https://i.pravatar.cc/500?img=16",
+    "message": "Our curriculum is designed in partnership with industry leaders to ensure students are job-ready from day one. With a 96% placement rate and partnerships with 200+ companies, VBHI bridges the gap between academia and industry."
+  },
+  "admissionOfficer": {
+    "name": "Tejas Shukracharya Dhore",
+    "designation": "Admission Coordinator",
+    "email": "tejasdhore45@gmail.com",
+    "phone": "+91 9370247537",
+    "officeHours": "Monday – Saturday: 9:00 AM – 5:30 PM"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Vidya Bharati Institute",
+  "short_name": "VBHI",
+  "description": "Premier School & College — Admissions, Courses, AI Chatbot",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B3D91",
+  "theme_color": "#0B3D91",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education"],
+  "lang": "en-IN"
+}

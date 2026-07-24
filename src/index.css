@@ -1,0 +1,250 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #0c1e3a;
+  --color-primary-dark: #071428;
+  --color-accent: #c9a227;
+  --color-accent-light: #e8c96a;
+  --color-highlight: #38bdf8;
+  --color-success: #059669;
+  --color-warning: #ea580c;
+  --color-error: #dc2626;
+  --font-sans: "Plus Jakarta Sans", "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans antialiased;
+    background-color: #f8fafc;
+  }
+
+  .dark body,
+  body:where(.dark *) {
+    background-color: #0b1120;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+
+  img {
+    @apply max-w-full h-auto;
+  }
+}
+
+/* Skip to main content link for accessibility */
+.skip-link {
+  @apply sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-white;
+}
+
+/* Respect reduced motion preferences (WCAG 2.2) */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ─── Animations ─── */
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-18px) scale(1.03); }
+}
+
+@keyframes float-slower {
+  0%, 100% { transform: translate(0, 0); }
+  33% { transform: translate(12px, -14px); }
+  66% { transform: translate(-8px, 10px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 20px rgba(201, 162, 39, 0.15); }
+  50% { box-shadow: 0 0 40px rgba(201, 162, 39, 0.35); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ─── Performance ─── */
+.section-padding {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 500px;
+  @apply px-4 py-16 sm:px-6 lg:px-8 lg:py-24;
+}
+
+/* ─── Premium surfaces ─── */
+.glass {
+  @apply border border-white/40 bg-white/75 shadow-xl backdrop-blur-xl;
+}
+
+.dark .glass {
+  @apply border-slate-700/50 bg-slate-900/75;
+}
+
+.glass-premium {
+  @apply border border-white/50 bg-white/80 shadow-2xl backdrop-blur-2xl;
+  box-shadow: 0 8px 32px rgba(12, 30, 58, 0.12), 0 2px 8px rgba(12, 30, 58, 0.06);
+}
+
+.dark .glass-premium {
+  @apply border-slate-600/40 bg-slate-900/80;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.premium-card {
+  @apply rounded-3xl border border-slate-200/80 bg-white shadow-xl transition-all duration-500 dark:border-slate-700/60 dark:bg-slate-900;
+  box-shadow: 0 4px 24px rgba(12, 30, 58, 0.08);
+}
+
+.premium-card:hover {
+  box-shadow: 0 12px 40px rgba(12, 30, 58, 0.14);
+  transform: translateY(-4px);
+}
+
+/* ─── Gradients ─── */
+.gradient-hero {
+  background: linear-gradient(135deg, #071428 0%, #0c1e3a 25%, #14325c 55%, #1a4a7a 80%, #0e7490 100%);
+  background-size: 200% 200%;
+  animation: gradient-shift 12s ease infinite;
+}
+
+.gradient-hero-static {
+  background: linear-gradient(135deg, #071428 0%, #0c1e3a 40%, #14325c 70%, #1a4a7a 100%);
+}
+
+.gradient-footer {
+  background: linear-gradient(160deg, #071428 0%, #0c1e3a 50%, #0f2744 100%);
+}
+
+.gradient-gold {
+  background: linear-gradient(135deg, #c9a227 0%, #e8c96a 50%, #c9a227 100%);
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent;
+  background-image: linear-gradient(135deg, #ffffff 0%, #e8c96a 50%, #38bdf8 100%);
+}
+
+.text-gradient-gold {
+  @apply bg-clip-text text-transparent;
+  background-image: linear-gradient(135deg, #c9a227, #f0d78c, #c9a227);
+  background-size: 200% auto;
+  animation: shimmer 4s linear infinite;
+}
+
+/* ─── Section backgrounds ─── */
+.bg-mesh {
+  background-color: #f8fafc;
+  background-image:
+    radial-gradient(at 20% 20%, rgba(56, 189, 248, 0.06) 0, transparent 50%),
+    radial-gradient(at 80% 10%, rgba(201, 162, 39, 0.05) 0, transparent 45%),
+    radial-gradient(at 60% 80%, rgba(12, 30, 58, 0.04) 0, transparent 50%);
+}
+
+.dark .bg-mesh {
+  background-color: #0b1120;
+  background-image:
+    radial-gradient(at 20% 20%, rgba(56, 189, 248, 0.08) 0, transparent 50%),
+    radial-gradient(at 80% 10%, rgba(201, 162, 39, 0.06) 0, transparent 45%),
+    radial-gradient(at 60% 80%, rgba(12, 30, 58, 0.15) 0, transparent 50%);
+}
+
+.section-alt {
+  @apply bg-slate-50 dark:bg-slate-950;
+  background-image: linear-gradient(180deg, transparent 0%, rgba(201, 162, 39, 0.03) 50%, transparent 100%);
+}
+
+/* ─── Interactive ─── */
+.card-hover {
+  @apply transition-all duration-500 ease-out;
+}
+
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(12, 30, 58, 0.12);
+}
+
+.btn-glow {
+  transition: all 0.35s ease;
+}
+
+.btn-glow:hover {
+  box-shadow: 0 8px 28px rgba(201, 162, 39, 0.35);
+  transform: translateY(-2px);
+}
+
+.icon-glow {
+  background: linear-gradient(135deg, rgba(12, 30, 58, 0.08), rgba(201, 162, 39, 0.12));
+}
+
+.dark .icon-glow {
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(201, 162, 39, 0.15));
+}
+
+/* ─── Floating orbs (hero decoration) ─── */
+.floating-orb {
+  animation: float-slow 7s ease-in-out infinite;
+}
+
+.floating-orb-delayed {
+  animation: float-slower 9s ease-in-out infinite;
+}
+
+/* ─── Video frame ─── */
+.video-frame {
+  @apply overflow-hidden rounded-3xl;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.15),
+    0 20px 60px rgba(7, 20, 40, 0.4),
+    0 0 80px rgba(201, 162, 39, 0.08);
+  animation: glow-pulse 4s ease-in-out infinite;
+}
+
+.video-frame-inner {
+  @apply rounded-2xl ring-2 ring-white/20;
+}
+
+/* ─── Section title accent ─── */
+.section-accent-line {
+  @apply mx-auto mt-4 h-1 w-16 rounded-full;
+  background: linear-gradient(90deg, transparent, #c9a227, #38bdf8, transparent);
+}
+
+/* ─── Navbar scrolled state ─── */
+.nav-scrolled {
+  @apply border-b border-slate-200/60 bg-white/90 shadow-lg backdrop-blur-xl dark:border-slate-700/50 dark:bg-slate-900/90;
+}
+
+/* ─── Stat counter highlight ─── */
+.stat-value {
+  @apply text-2xl font-bold;
+  background: linear-gradient(135deg, #c9a227, #e8c96a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

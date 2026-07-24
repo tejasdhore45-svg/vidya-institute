@@ -1,0 +1,10 @@
+[
+  { "date": "1 March 2026", "event": "Online Applications Open", "status": "active" },
+  { "date": "15 April 2026", "event": "Early Bird Deadline (10% Fee Concession)", "status": "upcoming" },
+  { "date": "20 July 2026", "event": "VBHI Engineering Entrance Test", "status": "upcoming" },
+  { "date": "1–15 August 2026", "event": "Document Verification at Campus", "status": "upcoming" },
+  { "date": "25 August 2026", "event": "Merit List Publication", "status": "upcoming" },
+  { "date": "1–10 September 2026", "event": "Fee Payment & Enrollment", "status": "upcoming" },
+  { "date": "1 July 2026", "event": "Academic Session Begins", "status": "upcoming" },
+  { "date": "30 June 2026", "event": "Final Admission Deadline", "status": "deadline" }
+]

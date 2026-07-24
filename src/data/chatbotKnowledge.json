@@ -1,0 +1,255 @@
+{
+  "topics": [
+    {
+      "id": "about",
+      "keywords": ["about", "college", "institute", "vbhi", "pattern", "syllabus", "curriculum", "education system", "information", "tell me", "कॉलेज", "संस्थान", "पैटर्न", "जानकारी"],
+      "keywords_hi": ["कॉलेज के बारे", "संस्थान", "पैटर्न", "शिक्षा व्यवस्था", "जानकारी"],
+      "en": "Vidya Bharati Institute (VBHI) — established 1987, Pune. 12,500+ students, 350+ faculty, 85+ courses. Affiliated to Savitribai Phule Pune University & CBSE (school wing). NAAC A+, AICTE approved. Semester pattern: Jul–Nov & Dec–Apr. 50-acre campus in Hinjawadi, Pune.",
+      "hi": "विद्या भारती संस्थान (VBHI) — 1987 से पुणे में। 12,500+ छात्र, 350+ शिक्षक, 85+ कोर्स। सावित्रीबाई फुले पुणे विश्वविद्यालय और CBSE से संबद्ध। NAAC A+, AICTE अनुमोदित। सेमेस्टर पैटर्न: जुलाई-नवंबर और दिसंबर-अप्रैल। हिंजवाडी में 50 एकड़ कैंपस।"
+    },
+    {
+      "id": "affiliation",
+      "keywords": ["affiliation", "affiliated", "university", "naac", "aicte", "approved", "recognized", "accreditation", "cbse", "संबद्ध", "मान्यता"],
+      "keywords_hi": ["संबद्धता", "विश्वविद्यालय", "मान्यता प्राप्त"],
+      "en": "Affiliated to Savitribai Phule Pune University & CBSE (School wing). Accreditations: NAAC A+ Grade, AICTE Approved, ISO 9001:2015 Certified. All degrees are university-recognized.",
+      "hi": "सावित्रीबाई फुले पुणे विश्वविद्यालय और CBSE (स्कूल विंग) से संबद्ध। मान्यता: NAAC A+ ग्रेड, AICTE अनुमोदित, ISO 9001:2015 प्रमाणित। सभी डिग्री विश्वविद्यालय द्वारा मान्यता प्राप्त।"
+    },
+    {
+      "id": "entrance",
+      "keywords": ["entrance", "exam", "test", "vbhi-et", "jee", "neet", "cat", "mat", "entrance exam", "प्रवेश परीक्षा", "परीक्षा"],
+      "keywords_hi": ["प्रवेश परीक्षा", "परीक्षा", "टेस्ट"],
+      "en": "Entrance exams: VBHI-ET (20 July 2026) for Engineering & Diploma. JEE Main accepted for B.Tech. NEET required for MBBS. CAT/MAT/CMAT for MBA. Junior College: based on 10th marks.",
+      "hi": "प्रवेश परीक्षा: VBHI-ET (20 जुलाई 2026) इंजीनियरिंग और डिप्लोमा के लिए। B.Tech के लिए JEE Main स्वीकार। MBBS के लिए NEET अनिवार्य। MBA के लिए CAT/MAT/CMAT। जूनियर कॉलेज: 10वीं अंकों पर आधारित।"
+    },
+    {
+      "id": "btech",
+      "keywords": ["b.tech", "btech", "engineering", "cse", "computer science", "mechanical", "इंजीनियरिंग"],
+      "keywords_hi": ["बीटेक", "इंजीनियरिंग", "कंप्यूटर"],
+      "en": "Engineering: B.Tech CSE (120 seats, ₹1,45,000/yr, 60% PCM) & B.Tech Mechanical (60 seats, ₹1,35,000/yr, 55% PCM). 4 years full-time. VBHI-ET or JEE Main accepted.",
+      "hi": "इंजीनियरिंग: B.Tech CSE (120 सीट, ₹1,45,000/वर्ष, 60% PCM) और B.Tech Mechanical (60 सीट, ₹1,35,000/वर्ष, 55% PCM)। 4 वर्ष पूर्णकालिक। VBHI-ET या JEE Main स्वीकार।"
+    },
+    {
+      "id": "mba_course",
+      "keywords": ["mba", "management", "business administration", "मैनेजमेंट", "एमबीए"],
+      "keywords_hi": ["एमबीए", "मैनेजमेंट", "बिजनेस"],
+      "en": "MBA: 2-year full-time, 90 seats, ₹2,10,000/year. Eligibility: Graduation 50%+, CAT/MAT/CMAT. Specializations: Finance, Marketing, HR, Operations. 96% placement rate.",
+      "hi": "MBA: 2 वर्ष पूर्णकालिक, 90 सीट, ₹2,10,000/वर्ष। योग्यता: स्नातक 50%+, CAT/MAT/CMAT। विशेषज्ञता: वित्त, विपणन, HR, संचालन। 96% प्लेसमेंट।"
+    },
+    {
+      "id": "mbbs_course",
+      "keywords": ["mbbs", "medical", "doctor", "neet", "hospital", "mbbs fee", "मेडिकल", "एमबीबीएस"],
+      "keywords_hi": ["एमबीबीएस", "मेडिकल", "डॉक्टर"],
+      "en": "MBBS: 5.5 years, 150 seats, ₹8,50,000/year. NEET qualified required, 12th PCB 60%+. 500-bed teaching hospital on campus. B.Sc Nursing also available (40 seats, ₹1,80,000/yr).",
+      "hi": "MBBS: 5.5 वर्ष, 150 सीट, ₹8,50,000/वर्ष। NEET उत्तीर्ण अनिवार्य, 12वीं PCB 60%+। कैंपस पर 500 बिस्तर का अस्पताल। B.Sc Nursing भी उपलब्ध (40 सीट, ₹1,80,000/वर्ष)।"
+    },
+    {
+      "id": "uniform",
+      "keywords": ["uniform", "dress", "dress code", "clothing", "यूनिफॉर्म", "ड्रेस कोड"],
+      "keywords_hi": ["यूनिफॉर्म", "ड्रेस कोड", "कपड़े"],
+      "en": "School wing: formal uniform mandatory. College: smart casual dress code. ID card must be worn on campus. No offensive/inappropriate clothing allowed.",
+      "hi": "स्कूल विंग: औपचारिक यूनिफॉर्म अनिवार्य। कॉलेज: स्मार्ट कैजुअल ड्रेस कोड। कैंपस पर ID कार्ड पहनना अनिवार्य। अनुचित कपड़े की अनुमति नहीं।"
+    },
+    {
+      "id": "attendance",
+      "keywords": ["attendance", "leave", "absent", "present", "उपस्थिति", "छुट्टी"],
+      "keywords_hi": ["उपस्थिति", "छुट्टी", "अनुपस्थित"],
+      "en": "Minimum 75% attendance required for exam eligibility. Leave application must be submitted to class coordinator. Medical leave requires doctor's certificate.",
+      "hi": "परीक्षा के लिए न्यूनतम 75% उपस्थिति आवश्यक। छुट्टी के लिए कक्षा समन्वयक को आवेदन दें। चिकित्सा छुट्टी के लिए डॉक्टर का प्रमाण पत्र आवश्यक।"
+    },
+    {
+      "id": "admissions",
+      "keywords": ["admission", "admissions", "apply", "application", "प्रवेश", "दाखिला", "फॉर्म", "अर्ज"],
+      "keywords_hi": ["प्रवेश", "दाखिला", "आवेदन", "फॉर्म भरना"],
+      "en": "Admissions for 2026-27 are OPEN! Last date: 30 June 2026. Apply online at Courses & Admissions page. Application fee: ₹500. Steps: 1) Fill form 2) Upload documents 3) Get Application Number 4) Document verification at campus.",
+      "hi": "सत्र 2026-27 के लिए प्रवेश खुले हैं! अंतिम तिथि: 30 जून 2026। वेबसाइट पर ऑनलाइन आवेदन करें। आवेदन शुल्क: ₹500। कदम: 1) फॉर्म भरें 2) दस्तावेज़ अपलोड करें 3) आवेदन संख्या प्राप्त करें 4) कैंपस पर सत्यापन।"
+    },
+    {
+      "id": "deadline",
+      "keywords": ["deadline", "last date", "closing date", "अंतिम तिथि", "आखिरी तारीख"],
+      "keywords_hi": ["अंतिम तिथि", "आखिरी तारीख", "कब तक"],
+      "en": "Admission deadline for session 2026-27 is 30 June 2026. Early applicants (before 15 April) get 10% fee concession. Entrance test: 20 July 2026.",
+      "hi": "सत्र 2026-27 की प्रवेश अंतिम तिथि 30 जून 2026 है। 15 अप्रैल से पहले आवेदन करने पर 10% शुल्क छूट मिलती है। प्रवेश परीक्षा: 20 जुलाई 2026।"
+    },
+    {
+      "id": "courses",
+      "keywords": ["course", "courses", "program", "programs", "degree", "कोर्स", "पाठ्यक्रम"],
+      "keywords_hi": ["कोर्स", "पाठ्यक्रम", "डिग्री", "प्रोग्राम"],
+      "en": "85+ programs: B.Tech CSE & Mechanical, MBBS, B.Sc Nursing, MBA, B.Com, Diploma Polytechnic, Junior College (11th-12th Science). Visit Courses page for full details.",
+      "hi": "85+ कार्यक्रम: B.Tech CSE और Mechanical, MBBS, B.Sc Nursing, MBA, B.Com, डिप्लोमा, जूनियर कॉलेज (11वीं-12वीं)। विवरण के लिए Courses पेज देखें।"
+    },
+    {
+      "id": "fees",
+      "keywords": ["fee", "fees", "cost", "price", "tuition", "शुल्क", "फीस"],
+      "keywords_hi": ["शुल्क", "फीस", "कितना खर्च", "फीस संरचना"],
+      "en": "Annual fees: B.Tech CSE ₹1,45,000 | B.Tech Mech ₹1,35,000 | MBA ₹2,10,000 | B.Com ₹45,000 | Junior College ₹35,000 | MBBS ₹8,50,000 | Hostel ₹85,000/yr extra.",
+      "hi": "वार्षिक शुल्क: B.Tech CSE ₹1,45,000 | B.Tech Mech ₹1,35,000 | MBA ₹2,10,000 | B.Com ₹45,000 | जूनियर कॉलेज ₹35,000 | MBBS ₹8,50,000 | हॉस्टल अतिरिक्त ₹85,000/वर्ष।"
+    },
+    {
+      "id": "scholarships",
+      "keywords": ["scholarship", "financial aid", "concession", "छात्रवृत्ति", "छूट"],
+      "keywords_hi": ["छात्रवृत्ति", "छूट", "वित्तीय सहायता"],
+      "en": "Scholarships: Merit (90%+ in 12th = 25% waiver), Sports (state/national), Need-based (income < ₹3L). SC/ST/OBC government scholarships facilitated. Apply before 15 July 2026.",
+      "hi": "छात्रवृत्ति: मेरिट (12वीं में 90%+ = 25% छूट), खेल (राज्य/राष्ट्रीय), आय आधारित (आय < ₹3 लाख)। SC/ST/OBC सरकारी छात्रवृत्ति उपलब्ध। 15 जुलाई 2026 से पहले आवेदन करें।"
+    },
+    {
+      "id": "eligibility",
+      "keywords": ["eligibility", "qualification", "criteria", "percentage", "योग्यता", "पात्रता"],
+      "keywords_hi": ["योग्यता", "पात्रता", "कितने प्रतिशत"],
+      "en": "Eligibility: B.Tech – 12th PCM 55-60% | MBA – Graduation 50%+ | B.Com – 12th 45%+ | Junior College – 10th 60%+ | MBBS – NEET qualified | Diploma – 10th 50%.",
+      "hi": "योग्यता: B.Tech – 12वीं PCM 55-60% | MBA – स्नातक 50%+ | B.Com – 12वीं 45%+ | जूनियर कॉलेज – 10वीं 60%+ | MBBS – NEET उत्तीर्ण | डिप्लोमा – 10वीं 50%।"
+    },
+    {
+      "id": "documents",
+      "keywords": ["document", "documents", "certificate", "marksheet", "दस्तावेज", "प्रमाण पत्र"],
+      "keywords_hi": ["दस्तावेज", "प्रमाण पत्र", "मार्कशीट", "कौन से कागजात"],
+      "en": "Required: 10th & 12th mark sheets, Transfer Certificate, Aadhaar, 4 passport photos, caste certificate (if applicable), migration certificate, income certificate (scholarship).",
+      "hi": "आवश्यक दस्तावेज़: 10वीं और 12वीं मार्कशीट, ट्रांसफर सर्टिफिकेट, आधार, 4 पासपोर्ट फोटो, जाति प्रमाण पत्र, माइग्रेशन सर्टिफिकेट, आय प्रमाण पत्र।"
+    },
+    {
+      "id": "hostel",
+      "keywords": ["hostel", "accommodation", "stay", "room", "mess", "छात्रावास", "हॉस्टल"],
+      "keywords_hi": ["छात्रावास", "हॉस्टल", "रहना", "मेस"],
+      "en": "Boys & girls hostels, 2000 beds. Fee: ₹85,000/yr (mess included). Wi-Fi, gym, study rooms, 24/7 security, laundry.",
+      "hi": "लड़के और लड़कियों के छात्रावास, 2000 बिस्तर। शुल्क: ₹85,000/वर्ष (मेस सहित)। Wi-Fi, जिम, स्टडी रूम, 24/7 सुरक्षा।"
+    },
+    {
+      "id": "transport",
+      "keywords": ["transport", "bus", "commute", "travel", "परिवहन", "बस"],
+      "keywords_hi": ["परिवहन", "बस", "आने जाने"],
+      "en": "35 GPS-enabled buses, 25 routes across Pune. Fee: ₹18,000/year. Lady attendant on each bus. Real-time tracking for parents.",
+      "hi": "35 GPS बसें, पुणे में 25 मार्ग। शुल्क: ₹18,000/वर्ष। प्रत्येक बस में महिला परिचारिका। माता-पिता के लिए रियल-टाइम ट्रैकिंग।"
+    },
+    {
+      "id": "faculty",
+      "keywords": ["faculty", "teacher", "professor", "staff", "शिक्षक", "फैकल्टी"],
+      "keywords_hi": ["शिक्षक", "फैकल्टी", "प्रोफेसर"],
+      "en": "350+ faculty including 45 Ph.D. holders. Student-teacher ratio 15:1. HODs from IIT, IIM, and top medical colleges. Visit Faculty & Campus page.",
+      "hi": "350+ शिक्षक जिनमें 45 पीएच.डी. धारक। छात्र-शिक्षक अनुपात 15:1। IIT, IIM के अनुभवी HOD। Faculty & Campus पेज देखें।"
+    },
+    {
+      "id": "departments",
+      "keywords": ["department", "departments", "विभाग"],
+      "keywords_hi": ["विभाग", "डिपार्टमेंट"],
+      "en": "6 departments: Computer Science & Engineering, Mechanical Engineering, Medical Sciences, Management Studies, Commerce & Arts, Science & Junior College.",
+      "hi": "6 विभाग: कंप्यूटर साइंस, मैकेनिकल इंजीनियरिंग, मेडिकल साइंस, मैनेजमेंट, कॉमर्स, साइंस और जूनियर कॉलेज।"
+    },
+    {
+      "id": "library",
+      "keywords": ["library", "books", "reading", "पुस्तकालय"],
+      "keywords_hi": ["पुस्तकालय", "किताबें"],
+      "en": "Central Library: 1,00,000+ books, 50+ journals, e-library, 24 reading rooms. Open till 8:00 PM on weekdays.",
+      "hi": "केंद्रीय पुस्तकालय: 1,00,000+ पुस्तकें, 50+ पत्रिकाएं, ई-लाइब्रेरी, 24 रीडिंग रूम। सप्ताह के दिनों में रात 8 बजे तक खुला।"
+    },
+    {
+      "id": "campus",
+      "keywords": ["campus", "facility", "facilities", "lab", "sport", "कैंपस", "सुविधा"],
+      "keywords_hi": ["कैंपस", "सुविधाएं", "लैब"],
+      "en": "50-acre campus: Smart classrooms, AI/Robotics lab, library, sports complex, hostel, auditorium (2000 seats), cafeteria, medical center, Wi-Fi, 24/7 security.",
+      "hi": "50 एकड़ कैंपस: स्मार्ट कक्षाएं, AI/रोबोटिक्स लैब, पुस्तकालय, खेल परिसर, छात्रावास, सभागृह, कैफेटेरिया, चिकित्सा केंद्र, Wi-Fi, 24/7 सुरक्षा।"
+    },
+    {
+      "id": "placements",
+      "keywords": ["placement", "job", "company", "package", "recruit", "नौकरी", "प्लेसमेंट"],
+      "keywords_hi": ["नौकरी", "प्लेसमेंट", "पैकेज"],
+      "en": "96% placement rate. Recruiters: TCS, Infosys, Wipro, Deloitte, Apollo Hospitals. Highest package 2025: ₹18 LPA. Dedicated Training & Placement Cell.",
+      "hi": "96% प्लेसमेंट दर। भर्तीकर्ता: TCS, Infosys, Wipro, Deloitte, Apollo Hospitals। उच्चतम पैकेज 2025: ₹18 LPA। समर्पित प्लेसमेंट सेल।"
+    },
+    {
+      "id": "events",
+      "keywords": ["event", "events", "fest", "cultural", "कार्यक्रम", "उत्सव"],
+      "keywords_hi": ["कार्यक्रम", "इवेंट", "उत्सव"],
+      "en": "Upcoming: VBHI-ET Entrance (20 Jul), Parent-Teacher Meeting (25 Jul), Utsav Cultural Fest (1 Aug), Placement Drive TCS & Infosys (10 Aug).",
+      "hi": "आगामी: VBHI-ET प्रवेश परीक्षा (20 जुलाई), अभिभावक-शिक्षक बैठक (25 जुलाई), उत्सव सांस्कृतिक महोत्सव (1 अगस्त), प्लेसमेंट ड्राइव (10 अगस्त)।"
+    },
+    {
+      "id": "timing",
+      "keywords": ["timing", "hours", "time", "schedule", "office", "समय", "कार्यालय"],
+      "keywords_hi": ["समय", "कार्यालय समय", "कब खुला"],
+      "en": "Classes: 9:00 AM – 4:30 PM (Mon–Sat). Office: 9:00 AM – 5:30 PM. Library: till 8:00 PM. Sunday: closed.",
+      "hi": "कक्षाएं: सुबह 9 – शाम 4:30 (सोम-शनि)। कार्यालय: सुबह 9 – शाम 5:30। पुस्तकालय: रात 8 बजे तक। रविवार: बंद।"
+    },
+    {
+      "id": "contact",
+      "keywords": ["contact", "phone", "email", "call", "address", "संपर्क", "फोन"],
+      "keywords_hi": ["संपर्क", "फोन", "ईमेल", "पता"],
+      "en": "Phone: +91 9370247537 | Email: tejasdhore45@gmail.com | Address: Plot 42, Knowledge Park, Hinjawadi Phase II, Pune 411057. WhatsApp available!",
+      "hi": "फोन: +91 9370247537 | ईमेल: tejasdhore45@gmail.com | पता: प्लॉट 42, नॉलेज पार्क, हिंजवाडी फेज II, पुणे 411057। WhatsApp उपलब्ध!"
+    },
+    {
+      "id": "certificates",
+      "keywords": ["certificate", "tc", "transfer", "migration", "degree certificate", "प्रमाण पत्र"],
+      "keywords_hi": ["प्रमाण पत्र", "टीसी", "डिग्री"],
+      "en": "TC issued after fee clearance. Migration certificate for out-of-state students. Degree certificates issued after university convocation. Apply at admin office with application form.",
+      "hi": "शुल्क निपटान के बाद TC जारी। बाहर के राज्य के छात्रों के लिए माइग्रेशन सर्टिफिकेट। डिग्री प्रमाण पत्र कन्वोकेशन के बाद। प्रशासन कार्यालय में आवेदन करें।"
+    },
+    {
+      "id": "calendar",
+      "keywords": ["calendar", "academic", "session", "semester", "शैक्षणिक कैलेंडर"],
+      "keywords_hi": ["कैलेंडर", "सत्र", "शैक्षणिक"],
+      "en": "Session 2026-27: Starts 1 July 2026. Semester 1: Jul–Nov, Semester 2: Dec–Apr. Exams: Nov & Apr. Holidays: Diwali (15 days), Winter (7 days).",
+      "hi": "सत्र 2026-27: 1 जुलाई 2026 से शुरू। सेमेस्टर 1: जुलाई-नवंबर, सेमेस्टर 2: दिसंबर-अप्रैल। परीक्षा: नवंबर और अप्रैल। छुट्टियां: दिवाली (15 दिन), सर्दी (7 दिन)।"
+    },
+    {
+      "id": "results",
+      "keywords": ["result", "results", "marks", "grade", "परिणाम", "अंक"],
+      "keywords_hi": ["परिणाम", "अंक", "ग्रेड"],
+      "en": "Results published on university portal within 45 days of exams. Internal marks available on student portal within 7 days. Revaluation application within 15 days of result.",
+      "hi": "परीक्षा के 45 दिनों के भीतर विश्वविद्यालय पोर्टल पर परिणाम। आंतरिक अंक 7 दिनों में छात्र पोर्टल पर। पुनर्मूल्यांकन हेतु 15 दिन का समय।"
+    },
+    {
+      "id": "sports",
+      "keywords": ["sport", "sports", "ground", "swimming", "gym", "cricket", "football", "खेल"],
+      "keywords_hi": ["खेल", "स्पोर्ट्स", "ग्राउंड"],
+      "en": "Sports facilities: Olympic-size ground, swimming pool, indoor basketball & badminton courts, gym, cricket & football teams. Annual sports meet in December. Sports scholarship for state/national players.",
+      "hi": "खेल सुविधाएं: ओलंपिक साइज ग्राउंड, स्विमिंग पूल, इंडोर बास्केटबॉल और बैडमिंटन, जिम, क्रिकेट और फुटबॉल टीम। वार्षिक खेल महोत्सव दिसंबर में। राज्य/राष्ट्रीय खिलाड़ियों के लिए छात्रवृत्ति।"
+    },
+    {
+      "id": "exam",
+      "keywords": ["exam", "exams", "examination", "test", "internal", "midterm", "final", "परीक्षा"],
+      "keywords_hi": ["परीक्षा", "इंटरनल", "फाइनल"],
+      "en": "Exams: Internal assessments throughout semester. University exams in Nov (Sem 1) and Apr (Sem 2). 75% attendance required. Revaluation within 15 days of result declaration.",
+      "hi": "परीक्षा: सेमेस्टर में आंतरिक मूल्यांकन। विश्वविद्यालय परीक्षा नवंबर (Sem 1) और अप्रैल (Sem 2) में। 75% उपस्थिति आवश्यक। परिणाम के 15 दिनों में पुनर्मूल्यांकन।"
+    },
+    {
+      "id": "wifi",
+      "keywords": ["wifi", "internet", "network", "online", "portal", "वाईफाई", "इंटरनेट"],
+      "keywords_hi": ["वाईफाई", "इंटरनेट", "ऑनलाइन"],
+      "en": "Campus-wide high-speed Wi-Fi for students and staff. Student portal for attendance, marks, and fee payment. Computer labs with 500+ systems.",
+      "hi": "पूरे कैंपस में हाई-स्पीड Wi-Fi। छात्र पोर्टल पर उपस्थिति, अंक और शुल्क भुगतान। 500+ सिस्टम वाले कंप्यूटर लैब।"
+    },
+    {
+      "id": "canteen",
+      "keywords": ["canteen", "cafeteria", "food", "mess", "lunch", "कैफेटेरिया", "खाना"],
+      "keywords_hi": ["कैंटीन", "कैफेटेरिया", "खाना", "मेस"],
+      "en": "Multi-cuisine cafeteria open 8 AM – 6 PM. Hygienic food at subsidized rates. Hostel mess serves breakfast, lunch, and dinner. Veg and non-veg options available.",
+      "hi": "मल्टी-क्यूज़ीन कैफेटेरिया सुबह 8 – शाम 6 बजे। स्वच्छ भोजन सब्सिडी दर पर। हॉस्टल मेस में नाश्ता, दोपहर और रात का खाना। शाकाहारी और मांसाहारी विकल्प।"
+    },
+    {
+      "id": "location",
+      "keywords": ["location", "where", "map", "direction", "reach", "hinjawadi", "pune", "कहाँ", "पता"],
+      "keywords_hi": ["स्थान", "कहाँ है", "कैसे पहुंचें", "हिंजवाडी"],
+      "en": "VBHI is located at Plot No. 42, Knowledge Park, Hinjawadi Phase II, Pune 411057, Maharashtra. 15 min from Hinjawadi IT Park. Bus routes from Pune city, Pimpri, and Wakad.",
+      "hi": "VBHI पता: प्लॉट नं. 42, नॉलेज पार्क, हिंजवाडी फेज II, पुणे 411057। हिंजवाडी IT पार्क से 15 मिनट। पुणे, पिंपरी और वाकड से बस मार्ग उपलब्ध।"
+    }
+  ],
+  "greetings": {
+    "en": "Hi! 👋 How can I help you today?\n\nI'm VBHI Smart Guide — ask me anything about our college:\n• Admissions & online apply\n• Courses & fees\n• Hostel, transport & campus\n• Placements, scholarships & contact\n\nType your question or pick a quick reply below.",
+    "hi": "नमस्ते! 👋 आज मैं आपकी कैसे मदद कर सकता हूं?\n\nमैं VBHI Smart Guide हूं — कॉलेज से जुड़े सभी सवालों के जवाब देता हूं:\n• प्रवेश और ऑनलाइन आवेदन\n• कोर्स और शुल्क\n• छात्रावास, परिवहन और कैंपस\n• प्लेसमेंट, छात्रवृत्ति और संपर्क\n\nअपना सवाल लिखें या नीचे से चुनें।"
+  },
+  "thanks": {
+    "en": "You're welcome! 😊 If you have any more questions about VBHI — admissions, courses, fees, or campus — I'm here to help. All the best!",
+    "hi": "आपका स्वागत है! 😊 VBHI से जुड़ा कोई और सवाल हो — प्रवेश, कोर्स, शुल्क — तो पूछें। शुभकामनाएं!"
+  },
+  "goodbye": {
+    "en": "Goodbye! 👋 Thank you for visiting Vidya Bharati Institute. For urgent help call +91 9370247537 or WhatsApp us anytime.",
+    "hi": "अलविदा! 👋 विद्या भारती संस्थान से जुड़ने के लिए धन्यवाद। तत्काल सहायता: +91 9370247537 | WhatsApp उपलब्ध।"
+  },
+  "offTopic": {
+    "en": "I'm VBHI Smart Guide — I only answer questions related to Vidya Bharati Institute (admissions, courses, fees, hostel, placements, campus, etc.).\n\nHow can I help you with college today?",
+    "hi": "मैं VBHI Smart Guide हूं — केवल विद्या भारती संस्थान से जुड़े सवालों के जवाब देता हूं (प्रवेश, कोर्स, शुल्क, छात्रावास, प्लेसमेंट, कैंपस)।\n\nकॉलेज से संबंधित कैसे मदद करूं?"
+  },
+  "escalation": {
+    "en": "This seems like a detailed query. Our admission office will help you better. Contact: +91 9370247537 | tejasdhore45@gmail.com | Or click WhatsApp below. Your query has been logged for the admin team.",
+    "hi": "यह एक विस्तृत प्रश्न है। हमारा प्रवेश कार्यालय बेहतर मदद करेगा। संपर्क: +91 9370247537 | tejasdhore45@gmail.com | नीचे WhatsApp पर क्लिक करें। आपका प्रश्न एडमिन टीम को भेज दिया गया है।"
+  }
+}

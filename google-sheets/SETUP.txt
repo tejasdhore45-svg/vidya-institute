@@ -1,0 +1,80 @@
+GOOGLE SHEETS SETUP — VBHI Demo Project (15 minutes, FREE)
+=========================================================
+
+When a student submits any form, data goes to:
+  1. Gmail (Web3Forms) — already working
+  2. Google Sheet — follow steps below
+
+STEP 1 — Create Google Sheet
+----------------------------
+1. Go to https://sheets.google.com
+2. Sign in with: tejasdhore45@gmail.com (or your college Gmail)
+3. Click "Blank spreadsheet"
+4. Name it: VBHI Admissions 2026
+5. Keep this tab open
+
+STEP 2 — Add the Script
+-----------------------
+1. In the sheet menu: Extensions → Apps Script
+2. Delete any code in the editor
+3. Open file: google-sheets/Code.gs from this project folder
+4. Copy ALL code and paste into Apps Script editor
+5. Click Save (disk icon), name project: VBHI Form Handler
+
+STEP 3 — Deploy as Web App
+--------------------------
+1. Click Deploy → New deployment
+2. Click gear icon → Select type: Web app
+3. Settings:
+   - Description: VBHI Form API
+   - Execute as: Me
+   - Who has access: Anyone
+4. Click Deploy
+5. Click Authorize access → choose your Google account → Allow
+6. COPY the Web App URL (ends with /exec)
+   Example: https://script.google.com/macros/s/AKfycbxxxxx/exec
+
+STEP 4 — Connect to Website
+---------------------------
+1. Open: vidya-institute/src/config/googleSheets.js
+2. Paste your URL inside the quotes:
+   export const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/YOUR_ID/exec';
+3. Save the file
+4. Restart website: npm run dev
+
+STEP 5 — Test
+-------------
+1. Open http://localhost:5173
+2. Submit Quick Admission or Contact form
+3. Open your Google Sheet — new row should appear within 5 seconds
+4. Also check Gmail for the email
+
+SHEET COLUMNS (auto-created on first submit)
+--------------------------------------------
+Submitted At | Form Type | Application ID | Student Name | Email | Phone |
+Course | Parent Name | DOB | Gender | Address | Previous School |
+Previous Marks | Photo | Documents | Subject | Message | Email Subject
+
+FOR REAL CLIENTS
+----------------
+- Use client's Gmail to create their own Sheet
+- Deploy script on their account
+- Paste their URL in googleSheets.js before delivery
+- Share Sheet with principal email (Viewer or Editor)
+
+TROUBLESHOOTING
+---------------
+- Data in wrong columns? Delete ALL rows in the sheet (including header row),
+  then submit one test form — headers will be recreated automatically.
+- After changing Code.gs: Deploy → Manage deployments → Edit (pencil) →
+  New version → Deploy (same URL still works).
+- No row in sheet? Check URL in googleSheets.js has no extra spaces
+- "Authorization required"? Redeploy with "Who has access: Anyone"
+- Email works but sheet doesn't? Re-authorize Apps Script deployment
+
+CORRECT COLUMN ORDER (Row 1 headers — do not change manually)
+--------------------------------------------------------------
+A: Submitted At | B: Form Type | C: Application ID | D: Student Name
+E: Email | F: Phone | G: Course | H: Parent Name | I: Date of Birth
+J: Gender | K: Address | L: Previous School | M: Previous Marks
+N: Photo | O: Documents | P: Subject | Q: Message | R: Email Subject

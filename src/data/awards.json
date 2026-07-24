@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "NAAC A+ Grade Accreditation",
+    "year": "2026",
+    "issuer": "National Assessment and Accreditation Council",
+    "icon": "award"
+  },
+  {
+    "id": 2,
+    "title": "Best Engineering College — Maharashtra",
+    "year": "2025",
+    "issuer": "Education World Magazine",
+    "icon": "trophy"
+  },
+  {
+    "id": 3,
+    "title": "ISO 9001:2015 Certified",
+    "year": "2024",
+    "issuer": "Bureau Veritas",
+    "icon": "certificate"
+  },
+  {
+    "id": 4,
+    "title": "AICTE Excellence Award",
+    "year": "2025",
+    "issuer": "All India Council for Technical Education",
+    "icon": "star"
+  },
+  {
+    "id": 5,
+    "title": "Green Campus Certification",
+    "year": "2024",
+    "issuer": "Indian Green Building Council",
+    "icon": "leaf"
+  },
+  {
+    "id": 6,
+    "title": "Top 50 Colleges in India",
+    "year": "2025",
+    "issuer": "NIRF Rankings (Band)",
+    "icon": "ranking"
+  }
+]

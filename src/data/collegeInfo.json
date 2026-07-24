@@ -1,0 +1,84 @@
+{
+  "name": "Vidya Bharati Institute of Higher Education",
+  "shortName": "VBHI",
+  "tagline": "Empowering Minds, Shaping Futures Since 1987",
+  "established": 1987,
+  "type": "Multi-Disciplinary Educational Institute",
+  "affiliation": "Savitribai Phule Pune University | CBSE Affiliated School Wing",
+  "accreditation": "NAAC A+ Grade | AICTE Approved | ISO 9001:2015 Certified",
+  "vision": "To be a globally recognized institution fostering innovation, integrity, and inclusive excellence in education.",
+  "mission": "To provide world-class education through cutting-edge curriculum, experienced faculty, and holistic student development programs.",
+  "owner": "Tejas Shukracharya Dhore",
+  "email": "tejasdhore45@gmail.com",
+  "phone": "+91 9370247537",
+  "whatsapp": "919370247537",
+  "address": "Plot No. 42, Knowledge Park, Hinjawadi Phase II, Pune, Maharashtra 411057, India",
+  "officeHours": "Monday – Saturday: 9:00 AM – 5:30 PM",
+  "social": {
+    "facebook": "https://facebook.com",
+    "instagram": "https://instagram.com",
+    "youtube": "https://youtube.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "stats": [
+    { "value": "12,500+", "label": "Students Enrolled" },
+    { "value": "350+", "label": "Expert Faculty" },
+    { "value": "85+", "label": "Courses Offered" },
+    { "value": "96%", "label": "Placement Rate" }
+  ],
+  "whyChooseUs": [
+    {
+      "icon": "graduation",
+      "title": "Academic Excellence",
+      "description": "Ranked among top 50 institutions in Maharashtra with consistently high university results."
+    },
+    {
+      "icon": "building",
+      "title": "World-Class Campus",
+      "description": "50-acre green campus with smart classrooms, advanced labs, and modern hostel facilities."
+    },
+    {
+      "icon": "briefcase",
+      "title": "Industry Connect",
+      "description": "Partnerships with 200+ companies including TCS, Infosys, Wipro, and leading hospitals."
+    },
+    {
+      "icon": "users",
+      "title": "Holistic Development",
+      "description": "Sports, cultural programs, NSS, NCC, and entrepreneurship cell for all-round growth."
+    },
+    {
+      "icon": "shield",
+      "title": "Safe & Secure",
+      "description": "24/7 CCTV surveillance, anti-ragging committee, and dedicated student counseling center."
+    },
+    {
+      "icon": "globe",
+      "title": "Global Exposure",
+      "description": "Student exchange programs with universities in UK, Germany, and Singapore."
+    }
+  ],
+  "admission": {
+    "status": "open",
+    "session": "2026-27",
+    "lastDate": "30 June 2026",
+    "startDate": "1 March 2026",
+    "documents": [
+      "10th & 12th Mark Sheets (original + photocopy)",
+      "Transfer Certificate / School Leaving Certificate",
+      "Aadhaar Card photocopy",
+      "Passport size photographs (4 copies)",
+      "Caste Certificate (if applicable)",
+      "Migration Certificate (for out-of-state students)",
+      "Income Certificate (for scholarship applicants)"
+    ],
+    "process": [
+      "Fill online admission form on website",
+      "Pay application fee of ₹500 online or at office",
+      "Upload required documents",
+      "Appear for entrance test / merit screening (if applicable)",
+      "Attend document verification at campus",
+      "Receive admission confirmation via email"
+    ]
+  }
+}

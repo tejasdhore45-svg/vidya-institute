@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "B.Tech Computer Science & Engineering",
+    "category": "Engineering",
+    "duration": "4 Years",
+    "seats": 120,
+    "eligibility": "12th with PCM, minimum 60% aggregate",
+    "fee": "₹1,45,000/year",
+    "mode": "Full-time",
+    "icon": "cpu",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "B.Tech Mechanical Engineering",
+    "category": "Engineering",
+    "duration": "4 Years",
+    "seats": 60,
+    "eligibility": "12th with PCM, minimum 55% aggregate",
+    "fee": "₹1,35,000/year",
+    "mode": "Full-time",
+    "icon": "cog",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "MBBS (Bachelor of Medicine)",
+    "category": "Medical",
+    "duration": "5.5 Years",
+    "seats": 150,
+    "eligibility": "NEET qualified, 12th PCB with 60%",
+    "fee": "₹8,50,000/year",
+    "mode": "Full-time",
+    "icon": "heart",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "name": "MBA (Master of Business Administration)",
+    "category": "Management",
+    "duration": "2 Years",
+    "seats": 90,
+    "eligibility": "Graduation with 50%, CAT/MAT/CMAT score",
+    "fee": "₹2,10,000/year",
+    "mode": "Full-time",
+    "icon": "chart",
+    "featured": true
+  },
+  {
+    "id": 5,
+    "name": "B.Com (Bachelor of Commerce)",
+    "category": "Commerce",
+    "duration": "3 Years",
+    "seats": 200,
+    "eligibility": "12th Commerce/Arts/Science with 45%",
+    "fee": "₹45,000/year",
+    "mode": "Full-time",
+    "icon": "book",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "name": "Diploma in Polytechnic (Mechanical)",
+    "category": "Polytechnic",
+    "duration": "3 Years",
+    "seats": 60,
+    "eligibility": "10th pass with 50% in Science & Maths",
+    "fee": "₹55,000/year",
+    "mode": "Full-time",
+    "icon": "wrench",
+    "featured": false
+  },
+  {
+    "id": 7,
+    "name": "B.Sc Nursing",
+    "category": "Medical",
+    "duration": "4 Years",
+    "seats": 40,
+    "eligibility": "12th PCB with 55%, NEET preferred",
+    "fee": "₹1,80,000/year",
+    "mode": "Full-time",
+    "icon": "medical",
+    "featured": false
+  },
+  {
+    "id": 8,
+    "name": "Junior College (11th & 12th Science)",
+    "category": "School",
+    "duration": "2 Years",
+    "seats": 300,
+    "eligibility": "10th pass with 60% aggregate",
+    "fee": "₹35,000/year",
+    "mode": "Full-time",
+    "icon": "school",
+    "featured": true
+  }
+]

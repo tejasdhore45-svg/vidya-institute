@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "When is the last date for admission?",
+    "answer": "The last date for admission for session 2026-27 is 30 June 2026. Early bird applicants who apply before 15 April 2026 receive a 10% fee concession."
+  },
+  {
+    "id": 2,
+    "question": "What documents are required for admission?",
+    "answer": "You need: 10th & 12th mark sheets, Transfer Certificate, Aadhaar card, 4 passport photos, caste certificate (if applicable), migration certificate (out-of-state), and income certificate (for scholarships)."
+  },
+  {
+    "id": 3,
+    "question": "What is the fee structure for B.Tech CSE?",
+    "answer": "B.Tech Computer Science & Engineering fee is ₹1,45,000 per year. This includes tuition, lab fees, and library charges. Hostel is separate at ₹85,000/year."
+  },
+  {
+    "id": 4,
+    "question": "Is hostel facility available?",
+    "answer": "Yes, we have separate boys and girls hostels with capacity for 2,000 students. Facilities include Wi-Fi, mess, gym, study rooms, and 24/7 security. Hostel fee is ₹85,000/year including mess."
+  },
+  {
+    "id": 5,
+    "question": "What is the placement record?",
+    "answer": "VBHI has a 96% placement rate. Our top recruiters include TCS, Infosys, Wipro, Deloitte, and Apollo Hospitals. Highest package in 2025 was ₹18 LPA."
+  },
+  {
+    "id": 6,
+    "question": "How can I apply for admission online?",
+    "answer": "Click 'Apply Now' on our website, fill the multi-step admission form, upload documents, and submit. You will receive a confirmation email with your Application ID."
+  },
+  {
+    "id": 7,
+    "question": "What are the college timings?",
+    "answer": "Regular classes run from 9:00 AM to 4:30 PM, Monday to Saturday. Office hours are 9:00 AM to 5:30 PM. Library is open till 8:00 PM on weekdays."
+  },
+  {
+    "id": 8,
+    "question": "Are scholarships available?",
+    "answer": "Yes. Merit scholarships (based on 12th marks), sports scholarships, and need-based scholarships are available. SC/ST/OBC students can also avail government scholarships."
+  }
+]

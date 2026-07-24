@@ -1,0 +1,98 @@
+[
+  {
+    "id": "library",
+    "title": "Central Library",
+    "icon": "book",
+    "image": "https://images.pexels.com/photos/159775/pexels-photo-159775.jpeg?auto=compress&cs=tinysrgb&w=700&h=450&fit=crop",
+    "description": "A state-of-the-art library spanning 15,000 sq. ft. with over 1,00,000 books, 50+ national and international journals, e-library access, and dedicated reading halls open till 8:00 PM.",
+    "highlights": ["1,00,000+ Books", "Digital Library", "24 Reading Rooms", "Open till 8 PM"]
+  },
+  {
+    "id": "laboratories",
+    "title": "Science Laboratories",
+    "icon": "flask",
+    "image": "https://images.pexels.com/photos/2280547/pexels-photo-2280547.jpeg?auto=compress&cs=tinysrgb&w=700&h=450&fit=crop",
+    "description": "Fully equipped Physics, Chemistry, and Biology labs with modern apparatus, safety protocols, and experienced lab instructors for hands-on experimental learning.",
+    "highlights": ["Physics Lab", "Chemistry Lab", "Biology Lab", "Safety Certified"]
+  },
+  {
+    "id": "computer-labs",
+    "title": "Computer Labs",
+    "icon": "computer",
+    "image": "https://images.pexels.com/photos/1181677/pexels-photo-1181677.jpeg?auto=compress&cs=tinysrgb&w=700&h=450&fit=crop",
+    "description": "8 computer labs with 500+ high-configuration systems, AI/Robotics lab, high-speed internet, and licensed software including MATLAB, AutoCAD, and development tools.",
+    "highlights": ["500+ PCs", "AI & Robotics Lab", "1 Gbps Internet", "Licensed Software"]
+  },
+  {
+    "id": "classrooms",
+    "title": "Smart Classrooms",
+    "icon": "classroom",
+    "image": "https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg?auto=compress&cs=tinysrgb&w=700&h=450&fit=crop",
+    "description": "80 smart classrooms with interactive whiteboards, projectors, air-conditioning, and ergonomic seating designed for focused and comfortable learning.",
+    "highlights": ["80 Smart Rooms", "Interactive Boards", "AC Classrooms", "Ergonomic Seating"]
+  },
+  {
+    "id": "sports",
+    "title": "Sports Complex",
+    "icon": "sport",
+    "image": "https://images.pexels.com/photos/47730/pexels-photo-47730.jpeg?auto=compress&cs=tinysrgb&w=700&h=450&fit=crop",
+    "description": "Olympic-size athletics track, cricket ground, football field, basketball and volleyball courts, indoor badminton hall, and professional coaching staff.",
+    "highlights": ["Cricket Ground", "Football Field", "Indoor Sports", "Professional Coaches"]
+  },
+  {
+    "id": "hostel",
+    "title": "Hostel Accommodation",
+    "icon": "hostel",
+    "image": "https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=700&h=450&fit=crop",
+    "description": "Separate boys and girls hostels with 2,000-bed capacity, hygienic mess, study rooms, Wi-Fi, gym, laundry, and 24/7 warden supervision.",
+    "highlights": ["2000 Beds", "Hygienic Mess", "Study Rooms", "24/7 Security"]
+  },
+  {
+    "id": "transport",
+    "title": "Transportation",
+    "icon": "bus",
+    "image": "https://images.pexels.com/photos/159376/pexels-photo-159376.jpeg?auto=compress&cs=tinysrgb&w=700&h=450&fit=crop",
+    "description": "Fleet of 35 GPS-enabled buses covering 25 routes across Pune and Pimpri-Chinchwad with lady attendants and real-time tracking for parents.",
+    "highlights": ["35 Buses", "25 Routes", "GPS Tracking", "Lady Attendants"]
+  },
+  {
+    "id": "medical",
+    "title": "Medical Room",
+    "icon": "medical",
+    "image": "https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=700&h=450&fit=crop",
+    "description": "On-campus medical center with qualified nurse, first-aid facilities, tie-up with 500-bed teaching hospital, and annual health check-up camps for all students.",
+    "highlights": ["Qualified Nurse", "First Aid 24/7", "Hospital Tie-up", "Health Camps"]
+  },
+  {
+    "id": "auditorium",
+    "title": "Auditorium",
+    "icon": "auditorium",
+    "image": "https://images.pexels.com/photos/277455/pexels-photo-277455.jpeg?auto=compress&cs=tinysrgb&w=700&h=450&fit=crop",
+    "description": "2,000-seat air-conditioned auditorium with professional sound and lighting systems for convocations, seminars, cultural events, and guest lectures.",
+    "highlights": ["2000 Seats", "AC Hall", "Pro Sound System", "Cultural Events"]
+  },
+  {
+    "id": "cafeteria",
+    "title": "Cafeteria",
+    "icon": "cafe",
+    "image": "https://images.pexels.com/photos/696218/pexels-photo-696218.jpeg?auto=compress&cs=tinysrgb&w=700&h=450&fit=crop",
+    "description": "Spacious cafeteria serving hygienic vegetarian and non-vegetarian meals, snacks, and beverages at subsidized rates with strict FSSAI compliance.",
+    "highlights": ["Hygienic Food", "Subsidized Rates", "FSSAI Certified", "Veg & Non-Veg"]
+  },
+  {
+    "id": "wifi",
+    "title": "Wi-Fi Campus",
+    "icon": "wifi",
+    "image": "https://images.pexels.com/photos/373543/pexels-photo-373543.jpeg?auto=compress&cs=tinysrgb&w=700&h=450&fit=crop",
+    "description": "Entire campus is Wi-Fi enabled with 1 Gbps fiber connectivity, filtered internet for academic use, and digital learning platform access from any corner.",
+    "highlights": ["Full Campus Wi-Fi", "1 Gbps Fiber", "Academic Filter", "Digital Platform"]
+  },
+  {
+    "id": "security",
+    "title": "Campus Security",
+    "icon": "security",
+    "image": "https://images.pexels.com/photos/538066/pexels-photo-538066.jpeg?auto=compress&cs=tinysrgb&w=700&h=450&fit=crop",
+    "description": "24/7 CCTV surveillance across campus, trained security personnel at all gates, anti-ragging squad, visitor management system, and emergency response protocols.",
+    "highlights": ["24/7 CCTV", "Trained Guards", "Anti-Ragging", "Visitor Management"]
+  }
+]

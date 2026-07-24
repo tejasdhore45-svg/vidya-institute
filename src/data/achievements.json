@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "State Rank 1 in B.Tech CSE",
+    "student": "Ananya Sharma",
+    "course": "B.Tech CSE, Batch 2025",
+    "description": "Secured 1st rank in Savitribai Phule Pune University with 9.8 CGPA.",
+    "icon": "trophy"
+  },
+  {
+    "id": 2,
+    "title": "Google Summer of Code Selection",
+    "student": "Rohan Kulkarni",
+    "course": "B.Tech CSE, Batch 2024",
+    "description": "Selected for GSoC 2025 with a stipend of $3,000 for open-source contribution.",
+    "icon": "code"
+  },
+  {
+    "id": 3,
+    "title": "National Sports Championship",
+    "student": "Team VBHI Cricket",
+    "course": "Inter-College Sports 2025",
+    "description": "Won the All India Inter-University Cricket Tournament held in Delhi.",
+    "icon": "sport"
+  },
+  {
+    "id": 4,
+    "title": "₹18 LPA Placement Package",
+    "student": "Sneha Patil",
+    "course": "MBA, Batch 2025",
+    "description": "Placed at Deloitte as Management Consultant with highest package of the batch.",
+    "icon": "briefcase"
+  }
+]

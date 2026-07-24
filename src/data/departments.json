@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Computer Science & Engineering",
+    "hod": "Prof. Priya Nair",
+    "programs": 4,
+    "faculty": 42,
+    "description": "AI, Machine Learning, Cyber Security, and Full-Stack Development with industry-aligned curriculum.",
+    "image": "https://images.pexels.com/photos/1181677/pexels-photo-1181677.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Engineering",
+    "hod": "Dr. Amit Deshmukh",
+    "programs": 3,
+    "faculty": 28,
+    "description": "CAD/CAM, Robotics, Thermal Engineering, and Manufacturing Technology with modern workshops.",
+    "image": "https://images.pexels.com/photos/256219/pexels-photo-256219.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "Medical Sciences",
+    "hod": "Dr. Sunita Patil",
+    "programs": 5,
+    "faculty": 65,
+    "description": "MBBS, Nursing, and Allied Health programs with 500-bed teaching hospital on campus.",
+    "image": "https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+  },
+  {
+    "id": 4,
+    "name": "Management Studies",
+    "hod": "Prof. Vikram Singh",
+    "programs": 3,
+    "faculty": 22,
+    "description": "MBA with specializations in Finance, Marketing, HR, and Operations with live industry projects.",
+    "image": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "Commerce & Arts",
+    "hod": "Dr. Meena Kulkarni",
+    "programs": 6,
+    "faculty": 35,
+    "description": "B.Com, M.Com, and Junior College programs with focus on accounting, economics, and business studies.",
+    "image": "https://images.pexels.com/photos/53621/pexels-photo-53621.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+  },
+  {
+    "id": 6,
+    "name": "Science & Junior College",
+    "hod": "Mrs. Kavita Joshi",
+    "programs": 4,
+    "faculty": 48,
+    "description": "11th & 12th Science with integrated JEE/NEET coaching and state-board excellence track record.",
+    "image": "https://images.pexels.com/photos/8199566/pexels-photo-8199566.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+  }
+]
